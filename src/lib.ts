@@ -7,7 +7,7 @@ export class APIError extends Error {
 }
 
 export async function api<T>(path: string, body?: object): Promise<T> {
-  const result = await fetch('/api' + path, body ? {
+  const result = await fetch((import.meta.env.VITE_API_PREFIX || '/api') + path, body ? {
     method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body),
   } : { cache: 'no-store' }).catch(() => { throw new Error('Проверьте подключение и повторите попытку.') })
   const data = await result.json().catch(() => null)

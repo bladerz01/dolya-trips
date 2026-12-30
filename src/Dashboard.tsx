@@ -105,7 +105,7 @@ function History({ detail, current }: { detail: Detail; current: number }) {
           <div className="row">Плательщик<strong>{name(entry.payerId)}</strong></div>
           <div className="row">Способ деления<strong>{entry.mode === 'equal' ? 'Поровну' : 'Вручную'}</strong></div>
           {entry.shares.map(s => <div className="row" key={s.userId}><span>{name(s.userId)}</span><strong>{money(s.amount)}</strong></div>)}
-          <small>Запись добавил(а) {name(entry.createdBy)}</small>
+          <small>Автор записи — {name(entry.createdBy)}</small>
         </> : <>
           <div className="row">Отправитель<strong>{name(entry.fromId)}</strong></div>
           <div className="row">Получатель<strong>{name(entry.toId)}</strong></div>
