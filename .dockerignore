@@ -1,0 +1,10 @@
+.git
+.env*
+node_modules
+data
+dist
+test-results
+playwright-report
+*.log
+*.sqlite*
+.DS_Store

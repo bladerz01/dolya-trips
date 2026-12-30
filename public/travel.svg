@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="324" viewBox="0 0 560 324" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <g id="coin" stroke="#172d55" stroke-width="3.5">
+      <ellipse cx="0" cy="5" rx="32" ry="36" fill="#f59b35"/>
+      <path d="m-26 21 1 8m8-1 1 8m9-3 1 7m9-6 1 6m8-8 1 5m7-11 1 6"/>
+      <ellipse cy="-2" rx="32" ry="35" fill="#ffcf4a"/>
+      <ellipse cy="-2" rx="24" ry="27" fill="#ffe181" stroke="#efa633" stroke-width="2.5"/>
+      <path d="M-7 14v-32h10a9 9 0 0 1 0 18h-15m0 7H6" stroke-width="4.5"/>
+      <path d="M-20-19q5-8 14-9" stroke="white" stroke-width="3"/>
+    </g>
+    <path id="star" d="M0-13Q1-1 12 0Q1 1 0 13Q-1 1-12 0Q-1-1 0-13Z" fill="#ffd04d" stroke="#172d55" stroke-width="2.5"/>
+  </defs>
+  <path d="M66 278C-58 178 105 55 212 89S399-6 492 90s30 198-149 199Z" fill="#e6ecff"/>
+  <ellipse cx="283" cy="291" rx="195" ry="12" fill="#d6dff9"/>
+  <path d="M65 210C-7 182 0 68 109 75c55 3 54 58 22 48C75 106 104-1 246 35c114 29 143 68 194 25" stroke="#5674c4" stroke-width="2.6" stroke-dasharray="7 9"/>
+  <g stroke="#172d55" stroke-width="3.5">
+    <path d="m413 47 113-34-58 83-15-30-14 16-1-26Z" fill="#fff"/>
+    <path d="m438 56 88-43-73 53-14 16Z" fill="#9bb5ff"/>
+    <path d="m439 82 20-6-6-10Z" fill="#406aff"/>
+    <path d="m453 66 73-53-58 83Z" fill="#e5efff"/>
+  </g>
+  <use href="#star" transform="translate(70 40) scale(.75)"/>
+  <use href="#star" transform="translate(502 151) scale(.92)"/>
+  <use href="#star" transform="translate(405 104) scale(.58)"/>
+  <use href="#star" transform="translate(53 266) scale(.85)"/>
+  <g stroke="#172d55" stroke-width="4">
+    <!-- Back of the wallet and bank cards -->
+    <g transform="rotate(-7 265 200)">
+      <rect x="140" y="112" width="245" height="163" rx="22" fill="#2447c4"/>
+      <path d="M166 127h208" stroke="#152f79" stroke-width="9"/>
+    </g>
+    <g transform="rotate(-24 223 155)">
+      <rect x="139" y="75" width="166" height="109" rx="12" fill="#36d5ac"/>
+      <path d="M140 94h164v21H140z" fill="#203660" stroke="none"/>
+      <rect x="156" y="129" width="28" height="18" rx="4" fill="#ffda66" stroke-width="2.6"/>
+      <path d="M197 140h31m-31 10h18" stroke-width="3"/>
+    </g>
+    <!-- Bistro receipt -->
+    <g transform="rotate(13 322 123)">
+      <path d="M269 192V37l10 7 10-7 10 7 10-7 10 7 10-7 10 7 10-7 10 7 10-7 10 7 10-7v155Z" fill="#fff"/>
+      <g stroke-width="3.6">
+        <path d="M293 67h36m-36 17h25m-25 17h34m29-34h9m-9 17h9m-9 17h9" stroke="#8496c3"/>
+        <path d="M291 117h77" stroke-dasharray="4 7" stroke="#8496c3"/>
+        <path d="M293 132h16m34 0h22"/>
+      </g>
+    </g>
+    <g transform="rotate(-7 269 205)">
+      <path d="M140 126q1 20 25 20h210a20 20 0 0 1 20 20v94a21 21 0 0 1-21 21H164q-24 0-24-23Z" fill="#224ac8"/>
+      <path d="M140 126q1 20 25 20h210a20 20 0 0 1 20 20v84a21 21 0 0 1-21 21H164q-24 0-24-23Z" fill="#416aff"/>
+      <path d="M151 163v80q0 15 16 15h200q16 0 16-15v-69q0-16-17-16H174" stroke="#97b4ff" stroke-width="2.5" stroke-dasharray="5 7"/>
+      <path d="M405 190h-59a24 24 0 0 0 0 48h51q9 0 9-11Z" fill="#173bb2" stroke="none"/>
+      <path d="M397 184h-51a24 24 0 0 0 0 48h51q10 0 10-11v-25q0-12-10-12Z" fill="#8facff"/>
+      <circle cx="347" cy="208" r="10" fill="#ffda55" stroke-width="3.5"/>
+      <path d="M203 194q6 38 44 38t44-38" stroke="#172d55" transform="translate(-9 22) scale(1 .86)" stroke-width="5"/>
+      <path d="M206 190v11m62-11v11" stroke-width="7"/>
+      <path d="M188 209h10m79 0h10" stroke="#ffab91" stroke-width="6"/>
+    </g>
+  </g>
+  <use href="#coin" transform="translate(80 184) rotate(-27) scale(.88)"/>
+  <use href="#coin" transform="translate(430 250) rotate(24) scale(1.05)"/>
+  <use href="#coin" transform="translate(476 275) rotate(74) scale(.46 .89)"/>
+  <path d="m115 259-13 4m16 7-8 9m381-65 16-9m-11 20 16 1" stroke="#172d55" stroke-width="3"/>
+  <circle cx="23" cy="234" r="4" fill="#416aff"/>
+  <circle cx="226" cy="44" r="4" fill="#16bfa3"/>
+  <circle cx="536" cy="180" r="4" fill="#16bfa3"/>
+</svg>
